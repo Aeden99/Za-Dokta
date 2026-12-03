@@ -38,11 +38,11 @@ what is open.
 ### How the notes are written
 
 Statements come with proofs, or with a precise reference when the proof is in the
-literature. The notes were drafted with Claude (Anthropic). The computed formulas are
+literature. The notes were drafted with help from Claude (Anthropic). The computed formulas are
 checked numerically or with computer algebra, and the scripts are in the
 [`checks`](https://github.com/Aeden99/Za-Dokta/tree/main/checks) folder of the repository.
 Formulas quoted from papers were compared with the arXiv versions, whose equation numbers
-are used. Not every section has been worked through by hand yet. The errors that remain
+are used. The errors that remain
 are mine.
 
 ### How the site is organised
